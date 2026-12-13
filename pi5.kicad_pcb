@@ -18885,6 +18885,32 @@
 				)
 			)
 		)
+		(property "Source" "https://github.com/schlae/cm5-reveng"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff921492-3989-4e7c-8eff-318119e7908c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Function" "PMIC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97954557-a851-4317-949a-c9944026b39a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -18922,7 +18948,7 @@
 				)
 			)
 		)
-		(property "Notes" "I2C address 0x38. Built-in hot-swap controller for DMG7430LFG MOSFET."
+		(property "Notes" "I2C address 0x38 (pins 50 SCL / 51 SDA; 1.8 kOhm pull-ups to 3V3 on CM5). Built-in hot-swap controller: pin 22 drives the gate of the DMG7430LFG MOSFET between USB-C 5V (TP11) and the board 5V (TP63). PMIC_EN (pin 65) is pulled up to 5V. Other pins: 10 VREF_3V3 (TP42), 11 PWR_BUT, 21 +5VIN, 47 VBAT, 52/53 32.768 kHz crystal, 55 3V3 sense, 62 RUN, 63 EN_LOAD_SW. Switch nodes: 2 LX1 3V7, 5 LX2 3V3, 13 LX3 1V8, 16 LX4 1V1, 19 LX5 0V6, 28 LX6 1V1_RP1, 31 LX7 0V8, 34/36/39/41 core. LDO outputs: 23 VDD_0V8_LDO, 24 VDD_1V1_RP1, 25 VDD_HDMI. Pin numbers come from the CM5 reverse engineering and are not confirmed on the Pi 5."
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23893,6 +23919,32 @@
 				)
 			)
 		)
+		(property "Replacement" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-SRSS-TB/926696"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "686ed7b4-fa50-4c92-80a0-3a756a70bb63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part" "JST BM04B-SRSS-TB(LF)(SN), 4-pin 1.0 mm SH, vertical (top entry)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82e4079f-ba30-4a11-86d3-3e9a7cf2fad3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -27485,6 +27537,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "3V3 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8645096-66bc-46be-a4a4-8b10c4cb845a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property "Datasheet" ""
@@ -32770,6 +32835,19 @@
 				(justify mirror)
 			)
 		)
+		(property "Function" "1V8 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c445b01d-262a-444f-8580-67b554ca13a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -34383,6 +34461,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "1V1 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "869e57a4-c7dc-4e90-a8ba-8cc37cf8cf3c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property "Datasheet" ""
@@ -37122,6 +37213,19 @@
 				(justify mirror)
 			)
 		)
+		(property "Function" "0V6 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4264635c-c3a9-40e9-8d81-2cf5366d4255")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -37776,6 +37880,19 @@
 				(justify mirror)
 			)
 		)
+		(property "Function" "3V7 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2cd55fa-a713-433c-8e3f-1d00f3901ad9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -37980,6 +38097,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "VREF_3V3 (PMIC pin 10)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34727cde-a1eb-4e1b-86f7-45ca824cbb72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property "Datasheet" ""
@@ -39999,6 +40129,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "0V8 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1569f4cd-595a-4533-b3e1-2bfd93a6ac20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property "Datasheet" ""
@@ -43956,6 +44099,19 @@
 				(justify mirror)
 			)
 		)
+		(property "Function" "USB-C 5V in (before hot-swap FET)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df3e0029-bf01-421d-a27b-c8a43f9ba86b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -44253,6 +44409,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "5V after hot-swap FET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2a6c090-a3db-4bf4-92a6-87a735ba0e85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property "Datasheet" ""
@@ -53059,6 +53228,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "VDD_BCM_CORE (SoC core)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd88e7cb-2dc7-4584-8ea8-f7f6d97a1394")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property "Datasheet" ""
