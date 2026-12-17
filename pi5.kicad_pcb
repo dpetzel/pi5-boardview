@@ -18885,6 +18885,30 @@
 				)
 			)
 		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0fd1cd6-7526-42b1-ac32-7c26a0068b40")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "734b92dd-ee47-4260-869e-9e58a6c9162d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Source" "https://github.com/schlae/cm5-reveng"
 			(at 0 0 0)
 			(unlocked yes)
@@ -18907,30 +18931,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e0fd1cd6-7526-42b1-ac32-7c26a0068b40")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "734b92dd-ee47-4260-869e-9e58a6c9162d")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23919,6 +23919,28 @@
 				)
 			)
 		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b2ed794-3041-42b0-a6b6-173f703d907e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35ac6fc1-0b18-4a37-855e-5d24eda96951")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Replacement" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-SRSS-TB/926696"
 			(at 0 0 0)
 			(unlocked yes)
@@ -23942,28 +23964,6 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2b2ed794-3041-42b0-a6b6-173f703d907e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "35ac6fc1-0b18-4a37-855e-5d24eda96951")
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -27539,19 +27539,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "3V3 rail"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c8645096-66bc-46be-a4a4-8b10c4cb845a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -27578,6 +27565,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "3V3 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8645096-66bc-46be-a4a4-8b10c4cb845a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -28022,7 +28022,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "C_0402_1005Metric"
+		(property "Value" "4u7"
 			(at 0 -1.16 225)
 			(layer "B.Fab")
 			(uuid "c03f29c4-535d-413c-825f-8f0db0b6b059")
@@ -28046,7 +28046,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4u7, 6.3V, X5R, 20%, 0402 Ceramic capacitor"
 			(at 0 0 225)
 			(layer "B.Fab")
 			(hide yes)
@@ -28063,6 +28063,20 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "00c6cd79-a158-4720-a769-6ae74b21cde1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Source" "https://forums.raspberrypi.com/viewtopic.php?t=402252#p2395118"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9721c4de-aa35-4955-ad01-7515dbe9d6ee")
 			(effects
 				(font
 					(size 1 1)
@@ -32835,19 +32849,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "1V8 rail"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c445b01d-262a-444f-8580-67b554ca13a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -32874,6 +32875,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "1V8 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c445b01d-262a-444f-8580-67b554ca13a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -34463,19 +34477,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "1V1 rail"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "869e57a4-c7dc-4e90-a8ba-8cc37cf8cf3c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -34502,6 +34503,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "1V1 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "869e57a4-c7dc-4e90-a8ba-8cc37cf8cf3c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -37213,19 +37227,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "0V6 rail"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4264635c-c3a9-40e9-8d81-2cf5366d4255")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -37252,6 +37253,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "0V6 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4264635c-c3a9-40e9-8d81-2cf5366d4255")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -37880,19 +37894,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "3V7 rail"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2cd55fa-a713-433c-8e3f-1d00f3901ad9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -37919,6 +37920,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "3V7 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2cd55fa-a713-433c-8e3f-1d00f3901ad9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -38099,19 +38113,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "VREF_3V3 (PMIC pin 10)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "34727cde-a1eb-4e1b-86f7-45ca824cbb72")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -38138,6 +38139,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "VREF_3V3 (PMIC pin 10)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34727cde-a1eb-4e1b-86f7-45ca824cbb72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -40131,19 +40145,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "0V8 rail"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1569f4cd-595a-4533-b3e1-2bfd93a6ac20")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -40170,6 +40171,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "0V8 rail"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1569f4cd-595a-4533-b3e1-2bfd93a6ac20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -44099,19 +44113,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "USB-C 5V in (before hot-swap FET)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "df3e0029-bf01-421d-a27b-c8a43f9ba86b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -44138,6 +44139,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "USB-C 5V in (before hot-swap FET)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df3e0029-bf01-421d-a27b-c8a43f9ba86b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -44411,19 +44425,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "5V after hot-swap FET"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d2a6c090-a3db-4bf4-92a6-87a735ba0e85")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -44450,6 +44451,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "5V after hot-swap FET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2a6c090-a3db-4bf4-92a6-87a735ba0e85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
@@ -53230,19 +53244,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Function" "VDD_BCM_CORE (SoC core)"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dd88e7cb-2dc7-4584-8ea8-f7f6d97a1394")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
@@ -53269,6 +53270,19 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Function" "VDD_BCM_CORE (SoC core)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd88e7cb-2dc7-4584-8ea8-f7f6d97a1394")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr exclude_from_pos_files exclude_from_bom)
