@@ -18948,7 +18948,7 @@
 				)
 			)
 		)
-		(property "Notes" "I2C address 0x38 (pins 50 SCL / 51 SDA; 1.8 kOhm pull-ups to 3V3 on CM5). Built-in hot-swap controller: pin 22 drives the gate of the DMG7430LFG MOSFET between USB-C 5V (TP11) and the board 5V (TP63). PMIC_EN (pin 65) is pulled up to 5V. Other pins: 10 VREF_3V3 (TP42), 11 PWR_BUT, 21 +5VIN, 47 VBAT, 52/53 32.768 kHz crystal, 55 3V3 sense, 62 RUN, 63 EN_LOAD_SW. Switch nodes: 2 LX1 3V7, 5 LX2 3V3, 13 LX3 1V8, 16 LX4 1V1, 19 LX5 0V6, 28 LX6 1V1_RP1, 31 LX7 0V8, 34/36/39/41 core. LDO outputs: 23 VDD_0V8_LDO, 24 VDD_1V1_RP1, 25 VDD_HDMI. Pin numbers come from the CM5 reverse engineering and are not confirmed on the Pi 5."
+		(property "Notes" "Pin numbers from the CM5 reverse engineering (github.com/schlae/cm5-reveng). I2C address 0x38 (pins 50 SCL / 51 SDA; 1.8 kOhm pull-ups to 3V3 on CM5). Built-in hot-swap controller: pin 22 drives the gate of the DMG7430LFG MOSFET between USB-C 5V (TP11) and the board 5V (TP63). PMIC_EN (pin 65) is pulled up to 5V. Other pins: 10 VREF_3V3 (TP42), 11 PWR_BUT, 21 +5VIN, 47 VBAT, 52/53 32.768 kHz crystal, 55 3V3 sense, 62 RUN, 63 EN_LOAD_SW. Switch nodes: 2 LX1 3V7, 5 LX2 3V3, 13 LX3 1V8, 16 LX4 1V1, 19 LX5 0V6, 28 LX6 1V1_RP1, 31 LX7 0V8, 34/36/39/41 core. LDO outputs: 23 VDD_0V8_LDO, 24 VDD_1V1_RP1, 25 VDD_HDMI."
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40967,7 +40967,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Notes" "Power button will not respond with this missing"
+		(property "Notes" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42047,7 +42047,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Notes" "PMZB600UNEL - 20 V, N-channel Trench MOSFET. Used for fan PWM speed control. Board can still be used without this if not using the fan, provided remaining solder is not shorting the pads "
+		(property "Notes" "PMZB600UNEL - 20 V, N-channel Trench MOSFET. Used for fan PWM speed control."
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -53426,7 +53426,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Notes" "If the red part of the status led works then this component is okay."
+		(property "Notes" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -53972,7 +53972,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Notes" "1uF decoupling cap in the RTC battery circuitry. Specifically this part Murata Electronics GRM033R60J105ME11D but any 1.0UF 6.3V 20% X5R 0201 cap should do."
+		(property "Notes" "1uF decoupling cap in the RTC battery circuitry."
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -56025,7 +56025,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Notes" "18K 1% 50mW 0201. Associated with the status LED, so its absence should not affect board stability."
+		(property "Notes" "18K 1% 50mW 0201."
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
